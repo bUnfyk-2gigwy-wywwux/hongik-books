@@ -1,10 +1,10 @@
 {
- "_설명": "책 『스키 위에 서라』 QR 고정 링크. 유튜브에 묶음을 올리면 bundles에 주소만 넣는다. 촬영분이 들어오면 해당 영상 ready를 true로, t를 새 시작초로 바꾼다.",
+ "_설명": "책 『스키 위에 서라』 QR 고정 링크. 유튜브에 묶음을 올리면 bundles에 주소만 넣는다. 영상이 바뀌어 시작초가 달라지면 해당 영상 t를 새 시작초로 바꾼다. 2판(2026-12-02): 묶음 4편 재업로드, 3D로 완성한 1-1·2-3·4-3·5-6·7-2 ready.",
  "bundles": {
-  "1": "https://youtu.be/duqJ8FzU_tE",
-  "2": "https://youtu.be/KiziCq8URNs",
-  "3": "https://youtu.be/h8VGRIQObsQ",
-  "4": "https://youtu.be/31cx9ks_sWo"
+  "1": "https://youtu.be/BBg6gC50s7o",
+  "2": "https://youtu.be/BVLyO730w7U",
+  "3": "https://youtu.be/Cv7y6VJ3zSc",
+  "4": "https://youtu.be/mG0MPJgKbrc"
  },
  "videos": {
   "1-1": {
@@ -12,7 +12,7 @@
    "chapter": "1장",
    "bundle": 1,
    "t": 1,
-   "ready": false
+   "ready": true
   },
   "1-2": {
    "title": "머리 위치와 밸런스",
@@ -47,7 +47,7 @@
    "chapter": "2장",
    "bundle": 1,
    "t": 227,
-   "ready": false
+   "ready": true
   },
   "D-2": {
    "title": "세 관절 함께",
@@ -82,7 +82,7 @@
    "chapter": "4장",
    "bundle": 2,
    "t": 73,
-   "ready": false
+   "ready": true
   },
   "D-3": {
    "title": "스트레칭 전환",
@@ -138,7 +138,7 @@
    "chapter": "5장",
    "bundle": 3,
    "t": 126,
-   "ready": false
+   "ready": true
   },
   "D-5": {
    "title": "외향·외경",
@@ -166,7 +166,7 @@
    "chapter": "7장",
    "bundle": 4,
    "t": 45,
-   "ready": false
+   "ready": true
   }
  }
 }
