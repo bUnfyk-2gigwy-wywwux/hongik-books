@@ -1,116 +1,116 @@
 {
- "_설명": "책 『스키로 멈춰라』 QR 고정 링크(stop/번호/). 유튜브에 묶음을 올리면 bundles에 주소만 넣는다. 영상이 바뀌어 시작초가 달라지면 해당 영상 t를 새 시작초로 바꾼다.",
- "bundles": {
-  "1": "",
-  "2": "",
-  "3": "",
-  "4": ""
- },
- "videos": {
-  "1-1": {
-   "title": "부츠 신기, 버클, 폴 길이와 그립",
-   "chapter": "1장",
-   "bundle": 1,
-   "t": 1,
-   "ready": true
+  "_설명": "책 『스키로 멈춰라』 QR 고정 링크(stop/번호/). 유튜브에 묶음을 올리면 bundles에 주소만 넣는다. 영상이 바뀌어 시작초가 달라지면 해당 영상 t를 새 시작초로 바꾼다.",
+  "bundles": {
+    "1": "https://youtu.be/MidYfjJsSpQ",
+    "2": "https://youtu.be/uRR1zHasu-U",
+    "3": "https://youtu.be/Tw6ZcA_9tjI",
+    "4": "https://youtu.be/jsyOrtGHLwU"
   },
-  "4-5": {
-   "title": "스케이팅, 계단 등행, 개각 등행",
-   "chapter": "4장",
-   "bundle": 2,
-   "t": 1,
-   "ready": true
-  },
-  "4-1": {
-   "title": "방향 바꾸기(스키 앞 기준)",
-   "chapter": "4장",
-   "bundle": 2,
-   "t": 31,
-   "ready": true
-  },
-  "4-2": {
-   "title": "방향 바꾸기(스키 뒤 기준)",
-   "chapter": "4장",
-   "bundle": 2,
-   "t": 49,
-   "ready": true
-  },
-  "4-3": {
-   "title": "킥턴(앞)",
-   "chapter": "4장",
-   "bundle": 2,
-   "t": 66,
-   "ready": true
-  },
-  "4-4": {
-   "title": "킥턴(옆)",
-   "chapter": "4장",
-   "bundle": 2,
-   "t": 82,
-   "ready": true
-  },
-  "5-1": {
-   "title": "넘어지기와 일어서기",
-   "chapter": "5장",
-   "bundle": 2,
-   "t": 96,
-   "ready": true
-  },
-  "6-1": {
-   "title": "직활강(앞)",
-   "chapter": "6장",
-   "bundle": 3,
-   "t": 1,
-   "ready": true
-  },
-  "6-2": {
-   "title": "직활강(옆)",
-   "chapter": "6장",
-   "bundle": 3,
-   "t": 9,
-   "ready": true
-  },
-  "6-3": {
-   "title": "직활강 하중",
-   "chapter": "6장",
-   "bundle": 3,
-   "t": 23,
-   "ready": true
-  },
-  "6-4": {
-   "title": "직활강에서 플루그로 이어질 때 주의",
-   "chapter": "6장",
-   "bundle": 3,
-   "t": 32,
-   "ready": true
-  },
-  "7-1": {
-   "title": "플루그 직활강(스노우 플라우)",
-   "chapter": "7장",
-   "bundle": 4,
-   "t": 1,
-   "ready": true
-  },
-  "7-2": {
-   "title": "플루그 활주에서 정지",
-   "chapter": "7장",
-   "bundle": 4,
-   "t": 17,
-   "ready": true
-  },
-  "7-3": {
-   "title": "패러렐 직활강과 플루그 직활강 반복",
-   "chapter": "7장",
-   "bundle": 4,
-   "t": 52,
-   "ready": true
-  },
-  "7-4": {
-   "title": "사활강(플루그)",
-   "chapter": "7장",
-   "bundle": 4,
-   "t": 67,
-   "ready": true
+  "videos": {
+    "1-1": {
+      "title": "부츠 신기, 버클, 폴 길이와 그립",
+      "chapter": "1장",
+      "bundle": 1,
+      "t": 1,
+      "ready": true
+    },
+    "4-5": {
+      "title": "스케이팅, 계단 등행, 개각 등행",
+      "chapter": "4장",
+      "bundle": 2,
+      "t": 1,
+      "ready": true
+    },
+    "4-1": {
+      "title": "방향 바꾸기(스키 앞 기준)",
+      "chapter": "4장",
+      "bundle": 2,
+      "t": 31,
+      "ready": true
+    },
+    "4-2": {
+      "title": "방향 바꾸기(스키 뒤 기준)",
+      "chapter": "4장",
+      "bundle": 2,
+      "t": 49,
+      "ready": true
+    },
+    "4-3": {
+      "title": "킥턴(앞)",
+      "chapter": "4장",
+      "bundle": 2,
+      "t": 66,
+      "ready": true
+    },
+    "4-4": {
+      "title": "킥턴(옆)",
+      "chapter": "4장",
+      "bundle": 2,
+      "t": 82,
+      "ready": true
+    },
+    "5-1": {
+      "title": "넘어지기와 일어서기",
+      "chapter": "5장",
+      "bundle": 2,
+      "t": 96,
+      "ready": true
+    },
+    "6-1": {
+      "title": "직활강(앞)",
+      "chapter": "6장",
+      "bundle": 3,
+      "t": 1,
+      "ready": true
+    },
+    "6-2": {
+      "title": "직활강(옆)",
+      "chapter": "6장",
+      "bundle": 3,
+      "t": 9,
+      "ready": true
+    },
+    "6-3": {
+      "title": "직활강 하중",
+      "chapter": "6장",
+      "bundle": 3,
+      "t": 23,
+      "ready": true
+    },
+    "6-4": {
+      "title": "직활강에서 플루그로 이어질 때 주의",
+      "chapter": "6장",
+      "bundle": 3,
+      "t": 32,
+      "ready": true
+    },
+    "7-1": {
+      "title": "플루그 직활강(스노우 플라우)",
+      "chapter": "7장",
+      "bundle": 4,
+      "t": 1,
+      "ready": true
+    },
+    "7-2": {
+      "title": "플루그 활주에서 정지",
+      "chapter": "7장",
+      "bundle": 4,
+      "t": 17,
+      "ready": true
+    },
+    "7-3": {
+      "title": "패러렐 직활강과 플루그 직활강 반복",
+      "chapter": "7장",
+      "bundle": 4,
+      "t": 52,
+      "ready": true
+    },
+    "7-4": {
+      "title": "사활강(플루그)",
+      "chapter": "7장",
+      "bundle": 4,
+      "t": 67,
+      "ready": true
+    }
   }
- }
 }
